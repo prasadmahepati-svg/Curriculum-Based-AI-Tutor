@@ -1,0 +1,29 @@
+query_id,question,category,generated_answer,reference_answer,bleu_score,rouge_l_score,latency_ms,num_sources,top_source,reviewer_comment
+1,What is photosynthesis?,Biology,"Based on the Class 8 Science curriculum, here's what I found about 'What is photosynthesis?':\n\n
+[From Chapter 18, Chunk 139]
+Examples spherical body in the nucleus. It is called are bacteria and blu",Photosynthesis is the process by which plants use sunlight to synthesize foods from carbon dioxide and water.,0.0035735700236242435,0.08791208791208792,0.07486343383789062,5,Chapter 18,Generated response covers key concepts
+2,Explain the difference between mitosis and meiosis.,Biology,"Based on the Class 8 Science curriculum, here's what I found about 'Explain the difference between mitosis and meiosis.':\n\n
+[From Chapter 18, Chunk 157]
+( ) (b) Each sperm is a single cell. ( ) (c) ","Mitosis produces two identical daughter cells for growth and repair, while meiosis produces four unique sex cells with half the chromosomes.",0.002737482394374453,0.07920792079207922,0.04649162292480469,5,Chapter 18,Generated response covers key concepts
+3,What is the periodic table?,Chemistry,"Based on the Class 8 Science curriculum, here's what I found about 'What is the periodic table?':\n\n
+[From Chapter 18, Chunk 82]
+In what deficiency in my body. form is it found in them? Where is iron","The periodic table is an organized arrangement of all known chemical elements by atomic number, electron configuration, and recurring chemical properties.",0.005771098608257974,0.09615384615384615,0.4673004150390625,5,Chapter 18,Generated response covers key concepts
+4,How do atoms form molecules?,Chemistry,"Based on the Class 8 Science curriculum, here's what I found about 'How do atoms form molecules?':\n\n
+[From Chapter 18, Chunk 82]
+In what deficiency in my body. form is it found in them? Where is iro","Atoms form molecules through chemical bonding when they share, transfer, or redistribute electrons to achieve stable electron configurations.",0.005370612407202237,0.07920792079207921,0.5133152008056641,5,Chapter 18,Generated response covers key concepts
+5,What is Newton's first law of motion?,Physics,"Based on the Class 8 Science curriculum, here's what I found about 'What is Newton's first law of motion?':\n\n
+[From Chapter 15., Chunk 209]
+You, too, slow down your bicycle whenever Gently push a bo","An object at rest stays at rest, and an object in motion stays in motion unless acted upon by an unbalanced force.",0.002324796558859722,0.03773584905660377,0.1480579376220703,5,Chapter 15.,Generated response covers key concepts
+6,Define velocity and acceleration.,Physics,"Based on the Class 8 Science curriculum, here's what I found about 'Define velocity and acceleration.':\n\n
+[From Chapter 9 the scientific facts related relief if you take some drugs, just say, Chunk ","Velocity is the rate of change of displacement in a specific direction, while acceleration is the rate of change of velocity.",0.0038746854543705096,0.12612612612612611,0.08463859558105469,5,"Chapter 9 the scientific facts related relief if you take some drugs, just say",Generated response covers key concepts
+7,What is the water cycle?,Biology,"Based on the Class 8 Science curriculum, here's what I found about 'What is the water cycle?':\n\n
+[From Chapter 18, Chunk 24]
+Water is important for proper growth I am very careful this and developme","The water cycle is the continuous process of evaporation, condensation, and precipitation that moves water around the Earth.",0.008323288034040588,0.14285714285714285,0.03337860107421875,5,Chapter 18,Generated response covers key concepts
+8,Explain what happens during digestion.,Biology,"Based on the Class 8 Science curriculum, here's what I found about 'Explain what happens during digestion.':\n\n
+[From Chapter 9 the scientific facts related relief if you take some drugs, just say, C","Digestion is the process of breaking down food into smaller, absorbable nutrients through mechanical and chemical means.",0.0028718620586135005,0.057692307692307696,0.09131431579589844,5,"Chapter 9 the scientific facts related relief if you take some drugs, just say",Generated response covers key concepts
+9,What are forces and how are they measured?,Physics,"Based on the Class 8 Science curriculum, here's what I found about 'What are forces and how are they measured?':\n\n
+[From Chapter 15., Chunk 205]
+FORCE Ü Force per unit area is called pressure. GRAVI",Forces are pushes or pulls that change an object's motion or shape. They are measured in Newtons (N) using a force meter.,0.0036867058447033006,0.11650485436893203,0.034332275390625,5,Chapter 15.,Generated response covers key concepts
+10,What is the rock cycle?,Physics,"Based on the Class 8 Science curriculum, here's what I found about 'What is the rock cycle?':\n\n
+[From Chapter 18, Chunk 88]
+It may be that the earlier under the soil. As more soil deposited generati","The rock cycle describes how igneous, sedimentary, and metamorphic rocks form, break down, and transform into other rock types.",0.006169197040606362,0.10101010101010101,0.13518333435058594,5,Chapter 18,Generated response covers key concepts
